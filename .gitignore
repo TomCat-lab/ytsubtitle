@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+.codeartsdoer/
+.merkle-snapshot.json
+.arts/
+*.log
+.DS_Store
+Thumbs.db
